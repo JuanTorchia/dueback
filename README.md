@@ -8,6 +8,16 @@ call the case done until deterministic evidence satisfies that contract.
 Built from scratch for All Things Agentic Hackathon 2026 in the **Taskmaster** category by one
 individual participant in Argentina. The project also targets the Individual/Hobbyist prize.
 
+[![CI](https://github.com/JuanTorchia/dueback/actions/workflows/ci.yml/badge.svg)](https://github.com/JuanTorchia/dueback/actions/workflows/ci.yml)
+[![Node.js](https://img.shields.io/badge/Node.js-22--24-339933?logo=node.js&logoColor=white)](package.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live demo](https://img.shields.io/badge/demo-live-0f766e)](https://bulbasour-503317.web.app)
+
+[![DueBack approval and verified-completion journey](docs/submission/evidence/2026-08-22/v12-final/dueback-demo-v12-final-contact-sheet.png)](https://youtu.be/Du5XadyAt1A)
+
+**Try it:** use the [live demo](https://bulbasour-503317.web.app), follow the
+[local quickstart](#local-setup), or inspect the [credential-free promise examples](examples/README.md).
+
 ## Judge access
 
 - App: <https://bulbasour-503317.web.app>
@@ -38,6 +48,14 @@ an isolated anonymous owner; optional Google linking preserves that owner and ma
 
 Bill-credit and replacement-with-tracking manifests prove reuse of approval, policy, broker,
 verifier, and lifecycle semantics. They are portability fixtures, not production integrations.
+
+| Capability                                          | Runnable evidence                                                                              |
+| --------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Extract a cited promise contract                    | [Clear English and Spanish refund samples](examples/README.md#clear-refund)                    |
+| Surface contradictions instead of guessing          | [Contradictory amount sample](examples/README.md#contradictory-amount)                         |
+| Treat instructions inside uploads as untrusted data | [Prompt-injection sample](examples/README.md#hostile-instructions)                             |
+| Refuse weak evidence as proof of completion         | [`pnpm evaluate`](docs/evaluation/results.md) and the 28-case synthetic corpus                 |
+| Preserve approval and action boundaries             | [`pnpm test`](packages/domain/test) and the [architecture notes](docs/architecture/dueback.md) |
 
 ## Google technology
 

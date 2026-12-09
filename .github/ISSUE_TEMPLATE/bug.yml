@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible DueBack failure.
+title: "[Bug]: "
+labels: [bug, needs-triage]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: Commit SHA or public deployment date
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Browser, OS, Node.js version, local or public demo
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        [
+          Intake and extraction,
+          Approval and authority,
+          Follow-through,
+          Evidence and completion,
+          Deployment,
+          Documentation
+        ]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Use synthetic data. Include steps, expected result, actual result, and a minimal sample when safe.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed credentials, personal information, and real consumer documents.
+          required: true

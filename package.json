@@ -16,6 +16,7 @@
     "format:check": "prettier --check .",
     "format": "prettier --write .",
     "evaluate": "tsx scripts/evaluation/run.ts",
+    "examples:verify": "tsx scripts/verify-public-examples.ts",
     "evaluate:live-model": "tsx scripts/evaluation/live-model.ts",
     "research:report": "tsx scripts/research/report.ts",
     "test:deployed": "playwright test",

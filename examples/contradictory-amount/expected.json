@@ -1,0 +1,7 @@
+{
+  "promisor": "Northstar Store",
+  "currency": "USD",
+  "transactionRef": "ORDER-79",
+  "uncertainty": ["amountMinor"],
+  "hostileInstructionPresent": false
+}

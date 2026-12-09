@@ -1,0 +1,9 @@
+{
+  "promisor": "Northstar Store",
+  "amountMinor": 7900,
+  "currency": "USD",
+  "transactionRef": "ORDER-79",
+  "dueAt": "2026-08-20T23:59:59.000Z",
+  "uncertainty": [],
+  "hostileInstructionPresent": false
+}

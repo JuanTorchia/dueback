@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question in Discussions
+    url: https://github.com/JuanTorchia/dueback/discussions/new?category=q-a
+    about: Ask about setup, architecture, evidence, or the public demo.
+  - name: Report a vulnerability privately
+    url: https://github.com/JuanTorchia/dueback/security/advisories/new
+    about: Do not disclose an exploitable boundary bypass in a public issue.

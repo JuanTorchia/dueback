@@ -10,7 +10,8 @@ const entryPoints = [
   "docs/submission/demo-script.md",
   "docs/submission/submission-release-checklist.md",
   "docs/evaluation/results.md",
-  "docs/evaluation/reproducibility.md"
+  "docs/evaluation/reproducibility.md",
+  "docs/evaluation/credential-free-demo.md"
 ];
 const publicEvidence = new Set([
   "https://bulbasour-503317.web.app",

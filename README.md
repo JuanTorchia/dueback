@@ -74,6 +74,9 @@ reachability review are recorded in [the production dependency audit](docs/secur
 
 ## Local setup
 
+To try the synthetic fixtures without starting services or setting credentials, follow the
+[credential-free demo walkthrough](docs/evaluation/credential-free-demo.md).
+
 Requirements: Node 22.x, Corepack, pnpm 10.34.5, a Google Cloud project with Application Default
 Credentials for live Gemini/Firestore paths. Unit and deterministic evaluation paths do not require
 paid credentials.

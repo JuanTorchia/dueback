@@ -22,6 +22,8 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm examples:verify
+      - run: node --test scripts/check-doc-links.test.mjs
+      - run: pnpm docs:check-links
       - run: pnpm typecheck
       - run: pnpm lint
       - run: pnpm test

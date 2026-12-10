@@ -12,6 +12,7 @@ The contestant project was initialized on 2026-08-15 during the hackathon period
 | Vitest                    | npm          | Automated tests                        | MIT                   |
 | Playwright                | npm          | Deployed mobile browser verification   | Apache-2.0            |
 | tsx                       | npm          | Reproducible TypeScript task runners   | MIT                   |
+| markdown-it               | npm          | Markdown parsing for docs link checks  | MIT; tooling only     |
 | Synthetic corpus/fixtures | This entry   | Evaluation and controlled demo data    | CC0-1.0               |
 | UI styling and copy       | This entry   | DueBack product interface              | Created 2026-08-15/16 |
 

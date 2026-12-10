@@ -102,6 +102,15 @@ pnpm --filter @dueback/web dev
 Open <http://localhost:3000/intake>. Package manifests contain the exact scripts available in each
 workspace.
 
+## Documentation link checks
+
+Run `pnpm docs:check-links` to check local paths referenced by the README, examples, submission,
+and evaluation entry points. CI runs this check without making network requests.
+
+To probe the two explicitly listed public demo and video URLs, run
+`pnpm docs:check-links --external`. This optional check only tests the first HTTP response; it
+does not follow redirects, verify the video, or contact private or rate-limited endpoints.
+
 ## Reproducible Google Cloud deployment
 
 The deployer creates/checks required APIs, Artifact Registry, service accounts and least-privilege
